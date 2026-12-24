@@ -320,12 +320,36 @@ h3 {
 .services-list {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 40px 44px;
+  gap: 40px 36px;
 }
 
 .service-group {
   border-top: 1px solid var(--border);
   padding-top: 22px;
+}
+
+.service-media {
+  margin-bottom: 18px;
+  overflow: hidden;
+  background-color: var(--bg-stone);
+  border: 1px solid var(--border);
+}
+
+.service-media img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.services-guarantee {
+  margin: 48px 0 0;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: var(--text-main);
+  max-width: 780px;
 }
 
 .service-group h3 {
@@ -399,9 +423,28 @@ h3 {
 }
 
 /* Mockup & Steps */
-.mockup-block {
-  max-width: 720px;
+.mockup-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 48px;
+  align-items: center;
   margin-bottom: 48px;
+}
+
+.mockup-block {
+  max-width: 680px;
+}
+
+.mockup-media {
+  overflow: hidden;
+  border: 1px solid #c5bfb4;
+  background-color: var(--bg);
+}
+
+.mockup-media img {
+  width: 100%;
+  aspect-ratio: 4 / 3.4;
+  object-fit: cover;
 }
 
 .mockup-block h2 {
@@ -439,8 +482,23 @@ h3 {
 }
 
 /* Contacts */
-.contacts-single {
-  max-width: 760px;
+.contacts-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.contacts-media {
+  overflow: hidden;
+  border: 1px solid var(--border-dark);
+  background-color: #262523;
+}
+
+.contacts-media img {
+  width: 100%;
+  aspect-ratio: 4 / 3.6;
+  object-fit: cover;
 }
 
 .contacts-info h2 {
@@ -642,6 +700,8 @@ h3 {
   }
 
   .hero-grid,
+  .mockup-grid,
+  .contacts-grid,
   .steps-row {
     grid-template-columns: 1fr;
     gap: 32px;

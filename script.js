@@ -37,7 +37,6 @@ const WORK_PHOTOS = [
   "image (41).webp",
   "image (42).webp",
   "image (43).webp",
-  "image (44).webp",
   "image.webp"
 ];
 
