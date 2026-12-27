@@ -1,19 +1,19 @@
 :root {
-  --bg: #f6f4f0;
-  --bg-surface: #ffffff;
-  --bg-stone: #ebe7e0;
-  --bg-granite: #1c1b1a;
-  --bg-footer: #141312;
+  --bg: #e6e8ea;
+  --bg-surface: #f1f2f4;
+  --bg-stone: #d6d9dd;
+  --bg-granite: #1f2225;
+  --bg-footer: #16181a;
 
-  --text-main: #181716;
-  --text-muted: #524e49;
-  --text-on-dark: #f2efe9;
-  --text-on-dark-muted: #b8b2a8;
+  --text-main: #17191b;
+  --text-muted: #4a4f55;
+  --text-on-dark: #eceef0;
+  --text-on-dark-muted: #a8aeb4;
 
   --accent: #6b1f24;
   --accent-hover: #53171b;
-  --border: #d7d1c7;
-  --border-dark: #383532;
+  --border: #c2c7cc;
+  --border-dark: #383c41;
 
   --font-serif: "PT Serif", Georgia, "Times New Roman", serif;
   --font-sans: "PT Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -212,7 +212,7 @@ h3 {
 }
 
 .btn-light:hover {
-  background-color: #dcd6cc;
+  background-color: #d2d6da;
 }
 
 .link-quiet {
@@ -372,7 +372,7 @@ h3 {
 
 .service-group li {
   padding: 8px 0;
-  border-bottom: 1px solid #e9e5de;
+  border-bottom: 1px solid #d9dde1;
   color: var(--text-main);
   font-size: 0.98rem;
 }
@@ -437,7 +437,7 @@ h3 {
 
 .mockup-media {
   overflow: hidden;
-  border: 1px solid #c5bfb4;
+  border: 1px solid #b6bcc2;
   background-color: var(--bg);
 }
 
@@ -465,7 +465,7 @@ h3 {
 }
 
 .step-item {
-  border-top: 1px solid #c5bfb4;
+  border-top: 1px solid #b6bcc2;
   padding-top: 20px;
 }
 
@@ -482,23 +482,8 @@ h3 {
 }
 
 /* Contacts */
-.contacts-grid {
-  display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
-  gap: 56px;
-  align-items: center;
-}
-
-.contacts-media {
-  overflow: hidden;
-  border: 1px solid var(--border-dark);
-  background-color: #262523;
-}
-
-.contacts-media img {
-  width: 100%;
-  aspect-ratio: 4 / 3.6;
-  object-fit: cover;
+.contacts-single {
+  max-width: 760px;
 }
 
 .contacts-info h2 {
@@ -582,7 +567,7 @@ h3 {
 .footer-legal {
   margin: 0;
   font-size: 0.86rem;
-  color: #9e988e;
+  color: #959ba2;
 }
 
 .footer-links {
@@ -713,7 +698,6 @@ h3 {
 
   .hero-grid,
   .mockup-grid,
-  .contacts-grid,
   .steps-row {
     grid-template-columns: 1fr;
     gap: 32px;
